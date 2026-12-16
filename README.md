@@ -1,12 +1,8 @@
 ## Opaaa, amigo(a)! Eu sou o Dennis Augusto 👋
 
-Here are some ideas to get you started:
-
 - 🔭 Atualmente estou trabalhando em um escritório de construção civil
 - 🌱 Estou estudando programação
 - 🤔 Estou em busca de oportunidades de emprego ou estágio na área, pois estou em constante aprendizado e desenvolvimento, com o objetivo de me tornar um bom profissional.
-
-
 
 <div>
   <a href="www.linkedin.com/in/dennis-augusto-9a3902293"></a>
